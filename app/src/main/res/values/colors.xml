@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="brand">#FF123478</color>
+    <color name="brand_dark">#FF0C2555</color>
+    <color name="brand_tint">#FFE7EBF5</color>
+    <color name="surface_page">#FFF7F7F5</color>
+    <color name="surface_card">#FFFFFFFF</color>
+    <color name="hairline">#FFE3E2DE</color>
+    <color name="text_primary">#FF1A1A19</color>
+    <color name="text_secondary">#FF6B6B67</color>
+    <color name="text_muted">#FF9A9A96</color>
+    <color name="success">#FF1D9E75</color>
+    <color name="record_dot">#FFE5342B</color>
+    <color name="warn_bg">#FFFBEFD3</color>
+    <color name="warn_stroke">#FFEBD5A0</color>
+    <color name="warn_text">#FF8A5A00</color>
+</resources>

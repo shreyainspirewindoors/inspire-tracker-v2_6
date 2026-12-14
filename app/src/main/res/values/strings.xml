@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Inspire Tracker</string>
+    <string name="gate_title">Grant access to continue</string>
+    <string name="gate_subtitle">Allow all four, then tap Start Working.</string>
+    <string name="start_working">Start Working</string>
+    <string name="perm_phone">Phone and call log</string>
+    <string name="perm_files">All files access</string>
+    <string name="perm_location">Location (keep it on)</string>
+    <string name="perm_battery">Battery unrestricted</string>
+    <string name="select_sim">Select Company SIM For Login</string>
+    <string name="active">Active</string>
+    <string name="monitoring_bg">Monitoring calls in the background</string>
+    <string name="enter_number">Enter this SIM\'s number</string>
+    <string name="save">Save</string>
+    <string name="profile">Profile</string>
+    <string name="offline_msg">No internet — location won\'t update until you\'re back online.</string>
+    <string name="confirm_prompt">Is this you? Confirm to start working.</string>
+    <string name="this_is_me">This is me</string>
+    <string name="cancel">Cancel</string>
+    <string name="checking">Checking number…</string>
+    <string name="not_registered">This number isn\'t registered on the CRM. Pick another SIM or contact admin.</string>
+    <string name="lookup_failed">Couldn\'t reach the server. Check internet and tap the SIM again.</string>
+    <string name="go_active">Go Active</string>
+    <string name="go_inactive">Go Inactive</string>
+    <string name="toggle_hint_inactive">You are Inactive. Nothing is sent until you go Active.</string>
+    <string name="toggle_hint_active">You are Active. Calls and location are being sent.</string>
+    <string name="toggle_login_first">Select your company SIM and confirm your identity first.</string>
+    <string name="active_short">● Active</string>
+    <string name="inactive_short">○ Inactive</string>
+    <string name="precise_title">Turn on precise location</string>
+    <string name="precise_msg">Location is set to Approximate. For accurate tracking, allow precise location for this app.</string>
+    <string name="precise_open">Open settings</string>
+    <string name="later">Later</string>
+</resources>
